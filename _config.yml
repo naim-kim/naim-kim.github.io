@@ -114,16 +114,16 @@ analytics:
 author:
   name: "Naim Kim (김나임)"
   avatar: # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio: "I am a Computer Science Student at Handong Global University"
-  location: "South Korea"
+  bio: "Backend engineer at Solideo Systems. TypeScript/NestJS & Spring Boot. Handong Global University '27."
+  location: "Seoul, South Korea"
   email:
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto:naimk5451@gmail.com"
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      # url: "https://your-website.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/naim-kim-cs/"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       # url: "https://twitter.com/"
