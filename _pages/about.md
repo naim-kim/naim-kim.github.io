@@ -5,25 +5,14 @@ layout: single
 author_profile: true
 ---
 
-Hi, I'm **Naim Kim** (김나임), a backend engineer who takes vague problems from first request to production.
+I'm Naim Kim (김나임), a backend developer in Seoul. I work mostly with TypeScript/NestJS and Java/Spring Boot.
 
-## Now
+- **Solideo Systems**, Developer (Aug 2026 – present): an internal HR platform used by about 350 people.
+- **[Skordit](https://skordit.com)**: app developer on a scoresheet and league app for amateur baseball.
+- **Handong Global University**, B.S. in AI, Computer Science & Electrical Engineering, graduating Feb 2027.
 
-- **Software Engineer, Solideo Systems** (Aug 2026 – present): internal HR platform used by ~350 employees. TypeScript, NestJS, PostgreSQL/Prisma, Docker, Prometheus/Grafana/Loki.
-- **App developer, [Skordit](https://skordit.com)** (2026 – present): digital scoresheet and league management for amateur baseball. Flutter + Supabase.
-- **Handong Global University**, B.S. in AI, Computer Science & Electrical Engineering (expected Feb 2027).
+This site is for notes: how something was built, what went wrong, and what I'd do differently. The [portfolio](https://boggy-whippet-d76.notion.site/Naim-Kim-Backend-Engineer-43e9ff02b1dc8160ad23e4964d02418c) has the projects and results in one page.
 
-## Selected projects
-
-- **H-DevPo**: AI portfolio generator in the department's mileage system (~420 users). Backend lead; presented at KCC 2026. [GitHub](https://github.com/HGU-WALAB/2026-hdevpo-back)
-- **Root**: content-archiving app on the App Store (iOS, Mac). Flutter frontend and Redis caching.
-- **Pree**: presentation feedback from speech analysis with AWS Transcribe. Sole backend; PARD LongKathon Grand Prize. [GitHub](https://github.com/Club-PARD/AESPArd_BE)
-- **Campus Festival Kiosk**: ordering and queue system that ran at a festival booth for 3 days. [GitHub](https://github.com/naim-kim/campus-festival-kiosk)
-
-## Languages
-
-Korean (native) · English (fluent; OPIc AL) · Spanish (DELE B2)
-
-## Contact
+Korean (native) · English (fluent) · Spanish (DELE B2)
 
 [Email](mailto:naimk5451@gmail.com) · [GitHub](https://github.com/naim-kim) · [LinkedIn](https://www.linkedin.com/in/naim-kim-cs/)

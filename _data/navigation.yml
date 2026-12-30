@@ -1,8 +1,5 @@
-# Portfolio navigation
 main:
-  - title: "Home"
+  - title: "Notes"
     url: /
   - title: "About"
     url: /about/
-  - title: "Blog"
-    url: /year-archive/
